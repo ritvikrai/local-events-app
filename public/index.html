@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Free Events</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📍 Local Free Events</h1>
+      <p class="subtitle">Municipal &amp; Library events near you</p>
+    </header>
+
+    <div id="location-status" class="location-status">
+      <div class="loading-spinner"></div>
+      <span>Getting your location...</span>
+    </div>
+
+    <div id="location-info" class="location-info hidden">
+      <span id="location-text"></span>
+      <button id="refresh-btn" class="refresh-btn" title="Refresh events">🔄</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Events</button>
+      <button class="filter-btn" data-filter="municipal">🏛️ Municipal</button>
+      <button class="filter-btn" data-filter="library">📚 Library</button>
+    </div>
+
+    <div id="events-container" class="events-container">
+      <!-- Events will be loaded here -->
+    </div>
+
+    <div id="error-container" class="error-container hidden">
+      <div class="error-icon">⚠️</div>
+      <h2>Unable to get events</h2>
+      <p id="error-message"></p>
+      <button id="retry-btn" class="retry-btn">Try Again</button>
+    </div>
+
+    <div id="no-events" class="no-events hidden">
+      <div class="empty-icon">📭</div>
+      <h2>No free events found</h2>
+      <p>Check back later for upcoming events in your area.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
